@@ -19,6 +19,8 @@ use constant {
   TIED      => 16,
   };
 
+our $VERSION = '0.18';
+
 our @EXPORT_OK  = ('watch');
 our %EXPORT_TAGS = (all => \@EXPORT_OK);
 
@@ -462,11 +464,9 @@ Tie::Trace - easy print debugging with tie, for watching variable
 
 =head1 VERSION
 
-Version 0.17
+Version 0.18
 
 =cut
-
-our $VERSION = '0.17';
 
 =head1 SYNOPSIS
 
